@@ -1,0 +1,41 @@
+{
+  "movie||daylight||action, adventure||unknown||unknown||unknown": {
+    "type": "movie",
+    "title": "Daylight",
+    "info": "Action, Adventure",
+    "rating_label": "by match",
+    "rating": 0.0,
+    "score_display": 86,
+    "album": "unknown",
+    "isbn": "unknown",
+    "isbn13": "unknown",
+    "cover_url": "https://m.media-amazon.com/images/M/MV5BZTM2YTg0OWUtODc5ZC00ZGU2LWFkZGYtMDFmZGE3NzFhYjM4XkEyXkFqcGc@._V1_SX300.jpg",
+    "favorite_id": "movie||daylight||action, adventure||unknown||unknown||unknown"
+  },
+  "book||the future of spacetime||stephen hawking/kip s. thorne/igor novikov/timothy ferris/alan lightman/richard     price||9780393324464||039332446x||unknown": {
+    "type": "book",
+    "title": "The Future of Spacetime",
+    "info": "Stephen Hawking/Kip S. Thorne/Igor Novikov/Timothy Ferris/Alan Lightman/Richard     Price",
+    "rating_label": "3.9/5",
+    "rating": 3.94,
+    "score_display": 89,
+    "album": "unknown",
+    "isbn": "039332446X",
+    "isbn13": "9780393324464",
+    "cover_url": "https://covers.openlibrary.org/b/id/246649-L.jpg",
+    "favorite_id": "book||the future of spacetime||stephen hawking/kip s. thorne/igor novikov/timothy ferris/alan lightman/richard     price||9780393324464||039332446x||unknown"
+  },
+  "music||what a wonderful world||kina grannis;imaginary future||unknown||unknown||what a wonderful world": {
+    "type": "music",
+    "title": "What a Wonderful World",
+    "info": "Kina Grannis;Imaginary Future",
+    "rating_label": "51/100",
+    "rating": 51.0,
+    "score_display": 84,
+    "album": "What a Wonderful World",
+    "isbn": "unknown",
+    "isbn13": "unknown",
+    "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/14/fc/9a/14fc9a84-090e-c1a7-0cd9-021d2518f4ed/195037384114.jpg/600x600bb.jpg",
+    "favorite_id": "music||what a wonderful world||kina grannis;imaginary future||unknown||unknown||what a wonderful world"
+  }
+}
